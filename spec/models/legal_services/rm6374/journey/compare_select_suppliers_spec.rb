@@ -46,7 +46,7 @@ RSpec.describe LegalServices::RM6374::Journey::CompareSelectSuppliers do
         it 'adds a minimum count error message requiring one supplier' do
           step.valid?
           expect(step.errors[:supplier_framework_ids]).to include(
-            'Please select a minimum of one supplier for comparison'
+            'Please select a minimum of one supplier'
           )
         end
       end

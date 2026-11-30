@@ -75,7 +75,8 @@ module LegalServices
           min_required = 1 unless [1, 3].include?(min_required)
           supplier_label = min_required == 1 ? 'supplier' : 'suppliers'
 
-          errors.add(:supplier_framework_ids, "Please select a minimum of #{NUM_TO_WORDS[min_required]} #{supplier_label} for comparison")
+          # errors.add(:supplier_framework_ids, "Please select a minimum of #{NUM_TO_WORDS[min_required]} #{supplier_label} for comparison")
+          errors.add(:supplier_framework_ids, "Please select a minimum of #{NUM_TO_WORDS[min_required]} #{supplier_label}#{' for comparison' if min_required != 1}")
         end
 
         def supplier_frameworks
