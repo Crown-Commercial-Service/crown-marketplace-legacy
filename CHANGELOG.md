@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [8.3.2] - 2026-12-02
+
+### Changed
+- Updated error message for ChooseCallOffMechanism page ([PR 2684](https://github.com/Crown-Commercial-Service/crown-marketplace-legacy/pull/2684))
+
+### Fixed
+- Changes to the sector now logs on admin side ([PR 2683](https://github.com/Crown-Commercial-Service/crown-marketplace-legacy/pull/2683))
+- Corrected phone number format on spreedsheet download ([PR 2681](https://github.com/Crown-Commercial-Service/crown-marketplace-legacy/pull/2681))
+- Fixed bug where Lot 2 path with 1 service and single supplier result in error ([PR 2680](https://github.com/Crown-Commercial-Service/crown-marketplace-legacy/pull/2680))
+
+
 ## [8.3.1] - 2026-11-20
 ### Changed
 - Upgrade ALPINE version to v3.24
